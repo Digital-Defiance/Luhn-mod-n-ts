@@ -3,7 +3,7 @@ import { defineConfig } from "vite";
 
 export default defineConfig({
   plugins: [react()],
-  base: "/luhn-mod-n-ts",
+  base: "/Luhn-mod-n-ts",
   build: {
     outDir: "dist",
     sourcemap: true,
