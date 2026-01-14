@@ -1,0 +1,11 @@
+*.test.ts
+*.spec.ts
+tsconfig.json
+jest.config.js
+.gitignore
+yarn.lock
+node_modules
+src
+coverage
+.DS_Store
+*.log

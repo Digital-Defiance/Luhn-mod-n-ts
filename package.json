@@ -1,0 +1,52 @@
+{
+  "name": "@digitaldefiance/luhn-mod-n",
+  "version": "1.0.0",
+  "description": "Enterprise-grade LUHN Modulo N algorithm implementation for TypeScript with support for bases 2-16",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "jest",
+    "test:watch": "jest --watch",
+    "test:coverage": "jest --coverage",
+    "build": "tsc",
+    "prepublishOnly": "yarn test && yarn build",
+    "publish:public": "npm publish --access public"
+  },
+  "keywords": [
+    "luhn",
+    "checksum",
+    "check-digit",
+    "validation",
+    "mod-n",
+    "credit-card",
+    "typescript",
+    "algorithm",
+    "base-conversion",
+    "error-detection"
+  ],
+  "author": "Digital Defiance, Jessica Mulein <jessica@digitaldefiance.org>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Digital-Defiance/Luhn-mod-n-ts.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Digital-Defiance/Luhn-mod-n-ts/issues"
+  },
+  "homepage": "https://github.com/Digital-Defiance/Luhn-mod-n-ts#readme",
+  "devDependencies": {
+    "@types/jest": "^29.5.11",
+    "@types/node": "^20.10.6",
+    "jest": "^29.7.0",
+    "ts-jest": "^29.1.1",
+    "typescript": "^5.3.3"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
